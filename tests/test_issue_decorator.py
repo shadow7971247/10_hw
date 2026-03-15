@@ -26,6 +26,6 @@ def check_issues_tab():
 
 def test_github():
     open_main_page()
-    search_for_repository("eroshenkoam/allure-example")
-    go_to_repository("eroshenkoam/allure-example")
+    search_for_repository("shadow7971247/shadow7971247.github.io")
+    go_to_repository("shadow7971247/shadow7971247.github.io")
     check_issues_tab()
