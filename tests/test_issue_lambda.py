@@ -1,0 +1,18 @@
+from selene import browser, be, by
+import allure
+
+
+def test_github():
+    with allure.step("Открываем главную страницу GitHub"):
+        browser.open("https://github.com")
+
+    with allure.step("Ищем репозиторий eroshenkoam/allure-example"):
+        browser.element(".header-search-button").click()
+        browser.element(".FormControl-input").send_keys("eroshenkoam/allure-example")
+        browser.element(".FormControl-input").submit()
+
+    with allure.step("Переходим в репозиторий"):
+        browser.element(by.link_text("eroshenkoam/allure-example")).click()
+
+    with allure.step("Проверяем наличие вкладки Issues"):
+        browser.element("#issues-tab").should(be.visible)
