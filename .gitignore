@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific
+allure-results/
+allure-report/
+allure-*/
+allure-*.zip
+allure-*.tar.gz
+
+# Test results
+results/
+reports/
+test-results/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Test reports
+*.html
+*.xml
+*.json
+*.trx
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.db
+
+# Selenium
+geckodriver.log
+chromedriver.log
+driver.log# created by virtualenv automatically
+*
